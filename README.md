@@ -2,6 +2,8 @@
 
 Expo builds on your own machines, tracked in one dashboard.
 
+![localxpo dashboard: every build of the team in one place](docs/images/1796234900898_image.png)
+
 The `localxpo` CLI builds, signs and submits iOS and Android apps with fastlane on your Mac or PC. This repo is the dashboard it reports to: live logs, steps, machine metrics, store credentials, submissions and a shared history. Builds never run on the server, and binaries never leave the machine.
 
 ```
